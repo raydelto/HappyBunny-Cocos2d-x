@@ -1,0 +1,155 @@
+# Cocos2d-x Project .gitignore
+
+# Build output directories
+bin/
+obj/
+[Dd]ebug*/
+[Rr]elease*/
+ipch/
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.opendb
+*.db
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.apk
+*.ipa
+*.i*86
+*.x86_64
+*.hex
+
+# Debug symbols
+*.dSYM/
+*.su
+*.pdb
+*.idb
+*.ilk
+*.exp
+
+# Java class files (Android)
+*.class
+
+# Generated files (Android)
+gen/
+build/
+local.properties
+proguard/
+.gradle/
+captures/
+
+# NDK build files
+obj/
+libs/
+jni/
+*.so
+
+# IDE - Android Studio
+.idea/
+*.iml
+.externalNativeBuild
+
+# IDE - Xcode
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+project.xcworkspace
+
+# IDE - Visual Studio
+.vs/
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+ipch/
+
+# IDE - Eclipse
+.metadata
+.classpath
+.project
+.settings/
+.loadpath
+
+# Cocos specific
+proj.android/bin/
+proj.android/gen/
+proj.android/obj/
+proj.android/libs/armeabi/
+proj.android/assets/
+cocos2d/build/
+cocos2d/cocos/platform/android/java/bin/
+cocos2d/cocos/platform/android/java/gen/
+cocos2d/cocos/platform/android/java/obj/
+cocos2d/cocos/platform/android/java/libs/
+
+# Mac
+.DS_Store
+*.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Local configuration files
+local.properties
+ant.properties
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Backup files
+*.bak
+*.swp
+*~
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# Virtual machine crash logs
+hs_err_pid*
